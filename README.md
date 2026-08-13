@@ -19,7 +19,6 @@ A responsive and attractive landing page created using HTML and CSS.
 
 **Project Folder:** `WebDev-L1-LandingPage`
 
----
 
 #### 2. 👩‍💻 Personal Portfolio
 
@@ -32,7 +31,6 @@ A personal portfolio website showcasing my introduction, skills, projects, and c
 
 **Project Folder:** `WebDev-L1-PersonalPortfolio`
 
----
 
 #### 3. 🌡️ Temperature Converter
 
@@ -46,7 +44,6 @@ A temperature conversion website that allows users to convert temperatures betwe
 
 **Project Folder:** `WebDev-L1-TemperatureConverter`
 
----
 
 ## 🛠️ Technologies Used
 
@@ -68,6 +65,5 @@ A temperature conversion website that allows users to convert temperatures betwe
 
 GitHub: [gargvrinda124-png](https://github.com/gargvrinda124-png)
 
----
 
 ⭐ Thank you for visiting my repository!
